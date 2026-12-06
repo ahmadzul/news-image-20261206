@@ -1,5 +1,9 @@
 # The World Today — Sunday 6 December 2026
 
+[![make.fun bounty](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/ahmadzul/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/ahmadzul/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 A newspaper-style poster (1024×1024 PNG) summing up the world news of
 Sunday 6 December 2026, for the make.fun bounty
 [news-image-20261206](https://make.fun/bounty/news-image-20261206).
